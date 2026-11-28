@@ -1,0 +1,18 @@
+module LatteNightMod
+{
+    imports
+    {
+        Base
+    }
+
+    /*
+    item ExampleItem
+    {
+        DisplayCategory = Material,
+        Weight = 0.5,
+        Type = Normal,
+        DisplayName = Example Item,
+        Icon = Sheet,
+    }
+    */
+}

@@ -1,0 +1,6 @@
+version=1
+id=
+title=LatteNightMod
+description=Base template for Project Zomboid Build 41 mod.
+tags=Build 41
+visibility=hidden
